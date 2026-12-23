@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from . import models, schemas
 from .database import Base, engine, get_db
+from .rag.service import answer_query
 from .security import create_access_token, get_current_user, hash_password, verify_password
 
 Base.metadata.create_all(bind=engine)
@@ -142,3 +143,21 @@ def stats(
         key=lambda a: a.deadline,
     )
     return {"total": len(apps), "by_status": by_status, "upcoming_deadlines": upcoming}
+
+
+# ---------- Retrieval (RAG) ----------
+
+@app.post("/rag/query", response_model=schemas.RagQueryOut)
+def rag_query(
+    payload: schemas.RagQueryIn,
+    db: Session = Depends(get_db),
+    current_user: models.User = Depends(get_current_user),
+):
+    """Ask a question over your own applications.
+
+    Returns grounded chunks retrieved from your applications only (never
+    another user's), each cited with its application id and match score.
+    """
+    apps = db.query(models.Application).filter(models.Application.owner_id == current_user.id).all()
+    answer = answer_query(apps, payload.query, k=payload.k)
+    return {"query": answer.query, "found": answer.found, "hits": answer.hits}

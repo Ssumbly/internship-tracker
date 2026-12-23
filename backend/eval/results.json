@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "questions": 20,
+    "hit_rate_at_1": 1.0,
+    "hit_rate_at_3": 1.0,
+    "mrr": 1.0,
+    "documents": 12,
+    "chunks": 12,
+    "mean_latency_ms": 0.057
+  },
+  "per_question": [
+    {
+      "question": "Which internship works with Kubernetes and Airflow pipelines?",
+      "expected_doc": "doc-ml-platform",
+      "retrieved": [
+        "doc-ml-platform",
+        "doc-devops"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Where would I build React TypeScript dashboard interfaces?",
+      "expected_doc": "doc-frontend",
+      "retrieved": [
+        "doc-frontend",
+        "doc-data-analytics",
+        "doc-rag-llm"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role processes card transactions and ledger reconciliation?",
+      "expected_doc": "doc-backend-payments",
+      "retrieved": [
+        "doc-backend-payments"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship trains object detection models for warehouse robots?",
+      "expected_doc": "doc-cv-robotics",
+      "retrieved": [
+        "doc-cv-robotics"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Where do I build SQL dashboards and A/B test readouts?",
+      "expected_doc": "doc-data-analytics",
+      "retrieved": [
+        "doc-data-analytics",
+        "doc-devops",
+        "doc-frontend"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role uses Swift and SwiftUI with TestFlight?",
+      "expected_doc": "doc-mobile-ios",
+      "retrieved": [
+        "doc-mobile-ios"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship does threat modeling and vulnerability scanning?",
+      "expected_doc": "doc-security",
+      "retrieved": [
+        "doc-security"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Where is the C++ LLVM compiler toolchain work?",
+      "expected_doc": "doc-compilers",
+      "retrieved": [
+        "doc-compilers",
+        "doc-mobile-ios",
+        "doc-backend-payments"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role evaluates retrieval augmented generation faithfulness and hallucination?",
+      "expected_doc": "doc-rag-llm",
+      "retrieved": [
+        "doc-rag-llm"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship writes firmware in C for a wearable sensor?",
+      "expected_doc": "doc-embedded",
+      "retrieved": [
+        "doc-embedded"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Where would I use Terraform and AWS with SLO dashboards?",
+      "expected_doc": "doc-devops",
+      "retrieved": [
+        "doc-devops",
+        "doc-data-analytics"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role builds Unity C# gameplay and matchmaking?",
+      "expected_doc": "doc-game",
+      "retrieved": [
+        "doc-game"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which team focuses on experiment tracking and model deployment?",
+      "expected_doc": "doc-ml-platform",
+      "retrieved": [
+        "doc-ml-platform",
+        "doc-backend-payments",
+        "doc-data-analytics"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship works on accessibility and design systems?",
+      "expected_doc": "doc-frontend",
+      "retrieved": [
+        "doc-frontend",
+        "doc-game",
+        "doc-embedded"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role works on perception with camera and lidar data?",
+      "expected_doc": "doc-cv-robotics",
+      "retrieved": [
+        "doc-cv-robotics",
+        "doc-data-analytics",
+        "doc-ml-platform"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship cleans messy event data and builds Tableau reports?",
+      "expected_doc": "doc-data-analytics",
+      "retrieved": [
+        "doc-data-analytics",
+        "doc-cv-robotics",
+        "doc-ml-platform"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role helps with incident response runbooks and access logs?",
+      "expected_doc": "doc-security",
+      "retrieved": [
+        "doc-security"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship tunes embeddings and chunking for a support assistant?",
+      "expected_doc": "doc-rag-llm",
+      "retrieved": [
+        "doc-rag-llm"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which role debugs I2C and SPI drivers to reduce power consumption?",
+      "expected_doc": "doc-embedded",
+      "retrieved": [
+        "doc-embedded"
+      ],
+      "rank_of_expected": 1
+    },
+    {
+      "question": "Which internship automates deploys with canary releases and chaos testing?",
+      "expected_doc": "doc-devops",
+      "retrieved": [
+        "doc-devops",
+        "doc-mobile-ios"
+      ],
+      "rank_of_expected": 1
+    }
+  ]
+}

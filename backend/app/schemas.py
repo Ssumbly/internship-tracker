@@ -76,3 +76,21 @@ class StatsOut(BaseModel):
     total: int
     by_status: dict[str, int]
     upcoming_deadlines: list[ApplicationOut]
+
+
+class RagQueryIn(BaseModel):
+    query: str = Field(min_length=1, max_length=500)
+    k: int = Field(default=3, ge=1, le=10)
+
+
+class RagHitOut(BaseModel):
+    application_id: int
+    company: str
+    chunk: str
+    score: float
+
+
+class RagQueryOut(BaseModel):
+    query: str
+    found: bool
+    hits: list[RagHitOut]
